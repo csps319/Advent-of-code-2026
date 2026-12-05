@@ -39,3 +39,8 @@ for i in range(barcode_length):
             break                 # don't try longer lengths
 
 print(total)
+
+#Part 2
+
+# barcode = ["".join(line.strip() for line in sys.stdin.readlines() if line.strip())] 
+# change this from barcode
