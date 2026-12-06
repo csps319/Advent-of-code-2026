@@ -11,7 +11,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), implemente
 | Day 1 | ✅ | ✅ | Dictionaries, Frequency Counting, Sorting |
 | Day 2 | ✅ | ✅ | Dictionaries, Hash Maps, Frequency Counting, Circular Traversal, Greedy
 | Day 3 | ✅ | ✅ | Hash Maps, 2D Grid Traversal, Coordinate Geometry, Brute Force
-| Day 4 | ⬜ | ⬜ | |
+| Day 4 | ✅ | ✅ | Brute Force, Pattern Matching, Cyclic Indexing, Arrays
 | Day 5 | ⬜ | ⬜ | |
 | Day 6 | ⬜ | ⬜ | |
 | Day 7 | ⬜ | ⬜ | |
