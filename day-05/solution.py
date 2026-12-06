@@ -59,7 +59,21 @@ print(sum(amount.keys()))
 
 #Part 2
 
+seen = {0}
+queue = deque([0])
 
+while queue:
+    change = queue.popleft()
+    for message in operations:
+        new_change = all_oper(message, change)
+        if new_change > 9999:       # more than four digits, button does nothing
+            continue
+        if new_change in seen:
+            continue
+        seen.add(new_change)
+        queue.append(new_change)
+
+print(sum(seen))
 
 
 
