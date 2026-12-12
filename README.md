@@ -16,7 +16,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), implemente
 | Day 6 | ✅ | ✅ | Graphs, Adjacency Lists, Degree Counting, Iterative Pruning, Grid Reconstruction, Coordinate Transformations
 | Day 7 | ✅ | ⬜ | Recursion, Regex, Pattern Matching, Hash Maps, Coordinate Geometry
 | Day 8 | ✅ | ✅ | String Manipulation, Simulation, Recursion, Mathematical Indexing, Optimisation, Dictionaries
-| Day 9 | ⬜ | ⬜ | |
+| Day 9 | ✅ | ⬜ | 2D Grid Traversal, Constraint Propagation, Directional Movement, Iterative Refinement
 | Day 10 | ⬜ | ⬜ | |
 | Day 11 | ⬜ | ⬜ | |
 | Day 12 | ⬜ | ⬜ | |
